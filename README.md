@@ -114,8 +114,8 @@ Hardware
 Cantidad | Descripción
 -------- | -----------
 1 | [Arduino Pro Mini 3.3 V @ 8 Mhz](http://arduino.cc/en/Main/ArduinoBoardProMini)
-1 | [Power Cell: LiPo Charger/Booster](https://www.sparkfun.com/products/11231) **
-1 | [Si4707 Weather Band Receiver Breakout](https://www.sparkfun.com/products/11129)
+1 | [Power Cell: LiPo Charger/Booster](https://web.archive.org/web/20170808055527/https://www.sparkfun.com/products/11231) ** ***
+1 | [Si4707 Weather Band Receiver Breakout](https://web.archive.org/web/20150330080912/https://www.sparkfun.com/products/11129) ***
 1 | Batería Li-Ion 3.7 V @ 800 mAh conector JST **
 2 | Led Bicolor 5 mm rojo/verde catodo común
 2 | Resistencia 33 Ω 1/4 W
@@ -129,6 +129,22 @@ Cantidad | Descripción
 1 | Convertidor AC a DC 5 V @ 500 mA conector USB tipo B macho
 
 ** Versión con batería de respaldo
+
+*** SparkFun ya no vende estas tarjetas (las ligas apuntan a copias
+archivadas de sus páginas), pero ambas son hardware abierto y se pueden
+fabricar con sus archivos de diseño para Eagle:
+
+- Si4707 Weather Band Receiver Breakout:
+  [sparkfun/Si4707_Breakout](https://github.com/sparkfun/Si4707_Breakout/tree/master/hardware)
+  (licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
+- Power Cell: LiPo Charger/Booster:
+  [PowerCell-v13.zip](https://cdn.sparkfun.com/datasheets/Prototyping/PowerCell-v13.zip)
+  y [esquemático PDF](https://cdn.sparkfun.com/datasheets/Prototyping/PowerCell-v13.pdf)
+  (licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/))
+
+El proyecto [Receptor alertas
+SAME](https://github.com/manuel-rabade/receptor-alertas-same) integra el
+chip Si4707 directamente en su placa, sin necesidad de la breakout.
 
 #### Antena monopolo
 
